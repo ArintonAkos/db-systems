@@ -1,0 +1,31 @@
+# System Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# SQL Server Backups and Logs
+*.bak
+*.log
+*.ldf
+*.mdf
+
+# Temporary Files
+*.tmp
+*.cache
+
+# Archives and Packages
+*.zip
+*.7z
+*.rar
+
+# IDE/Editor Config
+.vscode/
+.idea/
+
+# Course Materials (PDFs)
+*.pdf
+
+# Exam/Session Directories (Optional: Remove if you want to track them)
+Szesszio/
+Vizsga2023-01-31/
+
